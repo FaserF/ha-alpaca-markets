@@ -1,11 +1,13 @@
 # Alpaca Markets (for Home Assistant)
 
+<!-- ha-marketplace:exclude-start -->
 [![GitHub Release](https://img.shields.io/github/release/FaserF/ha-alpaca-markets.svg?style=flat-square)](https://github.com/FaserF/ha-alpaca-markets/releases)
 [![Downloads (Current release)](https://img.shields.io/github/downloads/FaserF/ha-alpaca-markets/latest/alpaca_markets.zip?label=Downloads%20(Current%20release)&style=flat-square)](https://github.com/FaserF/ha-alpaca-markets/releases)
 [![License](https://img.shields.io/github/license/FaserF/ha-alpaca-markets.svg?style=flat-square)](LICENSE)
 [![hacs](https://img.shields.io/badge/HACS-custom-orange.svg?style=flat-square)](https://hacs.xyz)
 [![Add to Home Assistant](https://my.home-assistant.io/badges/config_flow_start.svg)](https://my.home-assistant.io/redirect/config_flow_start/?domain=alpaca_markets)
 [![CI Orchestrator](https://github.com/FaserF/ha-alpaca-markets/actions/workflows/ci-orchestrator.yml/badge.svg)](https://github.com/FaserF/ha-alpaca-markets/actions/workflows/ci-orchestrator.yml)
+<!-- ha-marketplace:exclude-end -->
 
 A secure, production-grade Home Assistant integration for [Alpaca Markets](https://alpaca.markets/). Monitor your trading account, portfolio values, positions, market status, and execute orders directly from Home Assistant automations and dashboards with support for both **Paper Trading** and **Live Trading**.
 
@@ -46,15 +48,16 @@ A secure, production-grade Home Assistant integration for [Alpaca Markets](https
   - Native `DataUpdateCoordinator` with configurable polling interval.
   - Full localization (English & German).
   - Diagnostic export support (`diagnostics.py`).
-  - HACS compliant brand assets and automated release workflows.
+  - Home Assistant Marketplace (fka HACS) compliant brand assets and automated release workflows.
 
 ---
 
+<!-- ha-marketplace:exclude-start -->
 ## 📦 Installation
 
-### Method 1: Via HACS (Recommended)
+### Method 1: Via Home Assistant Marketplace (fka HACS) (Recommended)
 
-1. Open **HACS** in your Home Assistant instance.
+1. Open **Home Assistant Marketplace (fka HACS)** in your Home Assistant instance.
 2. Click on the three dots in the top right corner and select **Custom repositories**.
 3. Enter `https://github.com/FaserF/ha-alpaca-markets`, select **Integration** as the category, and click **Add**.
 4. Search for **Alpaca Markets**, click **Download**, and restart Home Assistant.
@@ -69,6 +72,7 @@ A secure, production-grade Home Assistant integration for [Alpaca Markets](https
 3. Restart Home Assistant.
 
 ---
+<!-- ha-marketplace:exclude-end -->
 
 ## ⚙️ Configuration
 
