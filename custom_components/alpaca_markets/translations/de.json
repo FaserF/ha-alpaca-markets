@@ -51,20 +51,48 @@
   },
   "entity": {
     "sensor": {
-      "portfolio_value": { "name": "Portfolio-Wert" },
-      "cash": { "name": "Bargeld" },
-      "equity": { "name": "Eigenkapital" },
-      "last_equity": { "name": "Letztes Eigenkapital" },
-      "buying_power": { "name": "Kaufkraft" },
-      "daytrading_buying_power": { "name": "Day-Trading Kaufkraft" },
-      "long_market_value": { "name": "Long-Marktwert" },
-      "short_market_value": { "name": "Short-Marktwert" },
-      "unrealized_pl": { "name": "Nicht realisierter G&V" },
-      "unrealized_plpc": { "name": "Nicht realisierter G&V %" },
-      "realized_pl": { "name": "Realisierter G&V Heute" },
-      "initial_margin": { "name": "Erstmarge" },
-      "maintenance_margin": { "name": "Wartungsmarge" },
-      "daytrade_count": { "name": "Day-Trade-Anzahl" },
+      "portfolio_value": {
+        "name": "Portfolio-Wert"
+      },
+      "cash": {
+        "name": "Bargeld"
+      },
+      "equity": {
+        "name": "Eigenkapital"
+      },
+      "last_equity": {
+        "name": "Letztes Eigenkapital"
+      },
+      "buying_power": {
+        "name": "Kaufkraft"
+      },
+      "daytrading_buying_power": {
+        "name": "Day-Trading Kaufkraft"
+      },
+      "long_market_value": {
+        "name": "Long-Marktwert"
+      },
+      "short_market_value": {
+        "name": "Short-Marktwert"
+      },
+      "unrealized_pl": {
+        "name": "Nicht realisierter G&V"
+      },
+      "unrealized_plpc": {
+        "name": "Nicht realisierter G&V %"
+      },
+      "realized_pl": {
+        "name": "Realisierter G&V Heute"
+      },
+      "initial_margin": {
+        "name": "Erstmarge"
+      },
+      "maintenance_margin": {
+        "name": "Wartungsmarge"
+      },
+      "daytrade_count": {
+        "name": "Day-Trade-Anzahl"
+      },
       "account_status": {
         "name": "Kontostatus",
         "state": {
@@ -80,25 +108,61 @@
           "account_closed": "Geschlossen"
         }
       },
-      "positions_count": { "name": "Offene Positionen" },
-      "positions_market_value": { "name": "Positionen Marktwert" },
-      "positions_unrealized_pl": { "name": "Positionen Nicht realisierter G&V" },
-      "open_orders": { "name": "Offene Aufträge" },
-      "next_market_open": { "name": "Nächste Marktöffnung" },
-      "next_market_close": { "name": "Nächster Marktschluss" }
+      "positions_count": {
+        "name": "Offene Positionen"
+      },
+      "positions_market_value": {
+        "name": "Positionen Marktwert"
+      },
+      "positions_unrealized_pl": {
+        "name": "Positionen Nicht realisierter G&V"
+      },
+      "open_orders": {
+        "name": "Offene Aufträge"
+      },
+      "next_market_open": {
+        "name": "Nächste Marktöffnung"
+      },
+      "next_market_close": {
+        "name": "Nächster Marktschluss"
+      }
     },
     "binary_sensor": {
-      "market_open": { "name": "Markt geöffnet" },
-      "trading_blocked": { "name": "Handel gesperrt" },
-      "account_blocked": { "name": "Konto gesperrt" },
-      "account_restricted": { "name": "Konto eingeschränkt" },
-      "pattern_day_trader": { "name": "Pattern-Day-Trader" },
-      "trade_suspended": { "name": "Handel ausgesetzt" },
-      "shorting_enabled": { "name": "Shorting aktiviert" }
+      "market_open": {
+        "name": "Markt geöffnet"
+      },
+      "trading_blocked": {
+        "name": "Handel gesperrt"
+      },
+      "account_blocked": {
+        "name": "Konto gesperrt"
+      },
+      "account_restricted": {
+        "name": "Konto eingeschränkt"
+      },
+      "pattern_day_trader": {
+        "name": "Pattern-Day-Trader"
+      },
+      "trade_suspended": {
+        "name": "Handel ausgesetzt"
+      },
+      "shorting_enabled": {
+        "name": "Shorting aktiviert"
+      }
     },
     "button": {
-      "cancel_all_orders": { "name": "Alle Aufträge stornieren" },
-      "close_all_positions": { "name": "Alle Positionen schließen" }
+      "cancel_all_orders": {
+        "name": "Alle Aufträge stornieren"
+      },
+      "close_all_positions": {
+        "name": "Alle Positionen schließen"
+      }
+    }
+  },
+  "issues": {
+    "deprecated_integration": {
+      "title": "Alpaca Markets-Integration ist veraltet (Deprecated)",
+      "description": "Diese Integration wird nicht mehr weiterentwickelt und wurde in Finance & Banking Hub (FaserF/ha-finance-hub) integriert. Deine Daten werden automatisch migriert — bitte entferne diese alte Integration, sobald Finance & Banking Hub aktiv ist."
     }
   }
 }
