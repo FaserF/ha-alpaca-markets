@@ -1,3 +1,11 @@
+> [!CAUTION]
+> # ⚠️ DEPRECATED — Merged into [FaserF/ha-finance-hub](https://github.com/FaserF/ha-finance-hub)
+>
+> This standalone integration has been consolidated into **[FaserF/ha-finance-hub](https://github.com/FaserF/ha-finance-hub)** (`finance_hub` / **Finance & Banking Hub**).
+> Existing entries are **automatically migrated** on startup when `ha-finance-hub` is installed. Please install `FaserF/ha-finance-hub` via HACS and do not open new issues here.
+
+---
+
 # Alpaca Markets (for Home Assistant)
 
 <!-- ha-marketplace:exclude-start -->
@@ -48,15 +56,16 @@ A secure, production-grade Home Assistant integration for [Alpaca Markets](https
   - Native `DataUpdateCoordinator` with configurable polling interval.
   - Full localization (English & German).
   - Diagnostic export support (`diagnostics.py`).
-  - HACS compliant brand assets and automated release workflows.
+  - Home Assistant Marketplace (fka HACS) compliant brand assets and automated release workflows.
 
 ---
 
+<!-- ha-marketplace:exclude-start -->
 ## 📦 Installation
 
-### Method 1: Via HACS (Recommended)
+### Method 1: Via Home Assistant Marketplace (fka HACS) (Recommended)
 
-1. Open **HACS** in your Home Assistant instance.
+1. Open **Home Assistant Marketplace (fka HACS)** in your Home Assistant instance.
 2. Click on the three dots in the top right corner and select **Custom repositories**.
 3. Enter `https://github.com/FaserF/ha-alpaca-markets`, select **Integration** as the category, and click **Add**.
 4. Search for **Alpaca Markets**, click **Download**, and restart Home Assistant.
@@ -65,12 +74,15 @@ A secure, production-grade Home Assistant integration for [Alpaca Markets](https
 
 1. Download the latest `alpaca_markets.zip` release from the [Releases](https://github.com/FaserF/ha-alpaca-markets/releases) page.
 2. Extract the archive into your Home Assistant directory:
+
    ```text
    config/custom_components/alpaca_markets/
    ```
+
 3. Restart Home Assistant.
 
 ---
+<!-- ha-marketplace:exclude-end -->
 
 ## ⚙️ Configuration
 
@@ -96,6 +108,7 @@ You can change the integration options at any time under **Settings → Devices 
 ## 📊 Entities & Sensors
 
 ### 📈 Monetary & Account Sensors
+
 | Entity | Type | Unit | Description |
 |---|---|---|---|
 | `sensor.alpaca_markets_portfolio_value` | Monetary | `$` | Total market value of equities + cash |
@@ -112,6 +125,7 @@ You can change the integration options at any time under **Settings → Devices 
 | `sensor.alpaca_markets_account_status` | Text | - | Account status (e.g. `active`, `restricted`) |
 
 ### 🕒 Market Status Sensors
+
 | Entity | Type | Description |
 |---|---|---|
 | `binary_sensor.alpaca_markets_market_open` | Running | `on` when market is currently open, `off` when closed |
@@ -119,6 +133,7 @@ You can change the integration options at any time under **Settings → Devices 
 | `sensor.alpaca_markets_next_market_close` | Timestamp | Date and time of next market closing |
 
 ### 🛡️ Safety & Account Binary Sensors
+
 | Entity | Type | Description |
 |---|---|---|
 | `binary_sensor.alpaca_markets_trading_blocked` | Problem | `on` if trading is blocked on account |
@@ -127,6 +142,7 @@ You can change the integration options at any time under **Settings → Devices 
 | `binary_sensor.alpaca_markets_pattern_day_trader` | Problem | `on` if flagged as Pattern Day Trader *(disabled by default)* |
 
 ### 🔘 Action Buttons
+
 | Button | Description |
 |---|---|
 | `button.alpaca_markets_cancel_all_orders` | Submits `DELETE /v2/orders` to immediately cancel all open orders |
@@ -137,6 +153,7 @@ You can change the integration options at any time under **Settings → Devices 
 ## 🧱 Services
 
 ### `alpaca_markets.place_order`
+
 Submit a new buy or sell order.
 
 ```yaml
@@ -152,6 +169,7 @@ data:
 ```
 
 ### `alpaca_markets.cancel_order`
+
 Cancel an open order by its UUID.
 
 ```yaml
@@ -162,6 +180,7 @@ data:
 ```
 
 ### `alpaca_markets.close_position`
+
 Close (liquidate) an open position by symbol.
 
 ```yaml
@@ -177,6 +196,7 @@ data:
 ## 📖 Automation Examples
 
 ### 🚨 Alert When Daily Loss Exceeds Threshold
+
 ```yaml
 alias: "Alpaca: High Loss Warning"
 trigger:
@@ -191,6 +211,7 @@ action:
 ```
 
 ### 🔔 Notify on Market Opening
+
 ```yaml
 alias: "Alpaca: US Market Opened"
 trigger:
@@ -209,13 +230,14 @@ action:
 ## ❓ Troubleshooting & FAQ
 
 ### Q: Why do monetary sensors show `$` instead of `€`?
+
 Alpaca trading accounts are primarily denominated in USD. Home Assistant can automatically convert currencies if your system currency is set accordingly.
 
 ### Q: How can I distinguish between Paper and Live accounts?
+
 Each configured instance displays its trading mode in the device title (e.g. `Alpaca Markets (Paper)` vs `Alpaca Markets (Live)`).
 
 ---
-
 
 ## 🔌 Recommended Hardware & Ecosystem Links
 
