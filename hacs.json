@@ -2,5 +2,6 @@
   "name": "Alpaca Markets",
   "render_readme": true,
   "zip_release": true,
-  "filename": "alpaca_markets.zip"
+  "filename": "alpaca_markets.zip",
+  "homeassistant": "2026.12.0"
 }

@@ -9,7 +9,11 @@ from typing import Any
 
 from homeassistant.config_entries import ConfigEntry
 from homeassistant.core import HomeAssistant
-from homeassistant.helpers.update_coordinator import DataUpdateCoordinator, UpdateFailed
+from homeassistant.helpers.update_coordinator import (
+    DataUpdateCoordinator,
+    UpdateFailed,
+    UpdateFailedUnreachable,
+)
 from homeassistant.util import dt as dt_util
 
 from .api.client import AlpacaAPIClient
@@ -206,7 +210,7 @@ class AlpacaDataCoordinator(DataUpdateCoordinator[AlpacaData]):
                 f"Alpaca API authentication failed: {err}"
             ) from err
         except AlpacaConnectionError as err:
-            raise UpdateFailed(f"Cannot connect to Alpaca API: {err}") from err
+            raise UpdateFailedUnreachable(f"Cannot connect to Alpaca API: {err}") from err
         except AlpacaError as err:
             raise UpdateFailed(f"Alpaca API error: {err}") from err
 
