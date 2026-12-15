@@ -17,7 +17,7 @@
 [![CI Orchestrator](https://github.com/FaserF/ha-alpaca-markets/actions/workflows/ci-orchestrator.yml/badge.svg)](https://github.com/FaserF/ha-alpaca-markets/actions/workflows/ci-orchestrator.yml)
 <!-- ha-marketplace:exclude-end -->
 
-A secure, production-grade Home Assistant integration for [Alpaca Markets](https://alpaca.markets/). Monitor your trading account, portfolio values, positions, market status, and execute orders directly from Home Assistant automations and dashboards with support for both **Paper Trading** and **Live Trading**.
+A Home Assistant integration for [Alpaca Markets](https://alpaca.markets/). Monitor your trading account, portfolio values, positions, market status, and execute orders directly from Home Assistant automations and dashboards with support for both **Paper Trading** and **Live Trading**.
 
 ---
 
